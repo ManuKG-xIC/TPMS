@@ -1,0 +1,787 @@
+$date
+	Fri Jan 30 23:01:20 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module apb_bridge_tb $end
+$var reg 1 ! pclk $end
+$var reg 1 " prstn $end
+$var reg 32 # read_data_m1 [31:0] $end
+$var reg 32 $ read_data_m2 [31:0] $end
+$scope module dut $end
+$var wire 1 % gnt_m1 $end
+$var wire 1 & gnt_m2 $end
+$var wire 1 ! pclk $end
+$var wire 32 ' prdata_s [31:0] $end
+$var wire 1 ( pready_s $end
+$var wire 1 " prstn $end
+$var wire 1 ) req_m2 $end
+$var wire 1 * req_m1 $end
+$var wire 1 + pwrite_m2 $end
+$var wire 1 , pwrite_m1 $end
+$var wire 32 - pwdata_m2 [31:0] $end
+$var wire 32 . pwdata_m1 [31:0] $end
+$var wire 1 / psel_m2 $end
+$var wire 1 0 psel_m1 $end
+$var wire 1 1 pready_s7 $end
+$var wire 1 2 pready_s6 $end
+$var wire 1 3 pready_s5 $end
+$var wire 1 4 pready_s4 $end
+$var wire 1 5 pready_s3 $end
+$var wire 1 6 pready_s2 $end
+$var wire 1 7 pready_s1 $end
+$var wire 1 8 pready_s0 $end
+$var wire 32 9 prdata_s7 [31:0] $end
+$var wire 32 : prdata_s6 [31:0] $end
+$var wire 32 ; prdata_s5 [31:0] $end
+$var wire 32 < prdata_s4 [31:0] $end
+$var wire 32 = prdata_s3 [31:0] $end
+$var wire 32 > prdata_s2 [31:0] $end
+$var wire 32 ? prdata_s1 [31:0] $end
+$var wire 32 @ prdata_s0 [31:0] $end
+$var wire 1 A penable_m2 $end
+$var wire 1 B penable_m1 $end
+$var wire 32 C paddr_m2 [31:0] $end
+$var wire 32 D paddr_m1 [31:0] $end
+$var reg 1 E current_master $end
+$var reg 32 F paddr_s [31:0] $end
+$var reg 1 G penable_s $end
+$var reg 32 H prdata_m1 [31:0] $end
+$var reg 32 I prdata_m2 [31:0] $end
+$var reg 1 J pready_m1 $end
+$var reg 1 K pready_m2 $end
+$var reg 1 L psel_s $end
+$var reg 1 M psel_s0 $end
+$var reg 1 N psel_s1 $end
+$var reg 1 O psel_s2 $end
+$var reg 1 P psel_s3 $end
+$var reg 1 Q psel_s4 $end
+$var reg 1 R psel_s5 $end
+$var reg 1 S psel_s6 $end
+$var reg 1 T psel_s7 $end
+$var reg 32 U pwdata_s [31:0] $end
+$var reg 1 V pwrite_s $end
+$scope module master1 $end
+$var wire 1 % gnt $end
+$var wire 1 ! pclk $end
+$var wire 32 W prdata [31:0] $end
+$var wire 1 J pready $end
+$var wire 1 " prstn $end
+$var reg 32 X addr_reg [31:0] $end
+$var reg 2 Y next_state [1:0] $end
+$var reg 32 Z paddr [31:0] $end
+$var reg 1 B penable $end
+$var reg 1 0 psel $end
+$var reg 32 [ pwdata [31:0] $end
+$var reg 1 , pwrite $end
+$var reg 1 * req $end
+$var reg 2 \ state [1:0] $end
+$var reg 1 ] trans_valid $end
+$var reg 32 ^ wdata_reg [31:0] $end
+$var reg 1 _ write_reg $end
+$scope task read_trans $end
+$var reg 32 ` addr [31:0] $end
+$var reg 32 a data [31:0] $end
+$upscope $end
+$scope task write_trans $end
+$var reg 32 b addr [31:0] $end
+$var reg 32 c data [31:0] $end
+$upscope $end
+$upscope $end
+$scope module master2 $end
+$var wire 1 & gnt $end
+$var wire 1 ! pclk $end
+$var wire 32 d prdata [31:0] $end
+$var wire 1 K pready $end
+$var wire 1 " prstn $end
+$var reg 32 e addr_reg [31:0] $end
+$var reg 2 f next_state [1:0] $end
+$var reg 32 g paddr [31:0] $end
+$var reg 1 A penable $end
+$var reg 1 / psel $end
+$var reg 32 h pwdata [31:0] $end
+$var reg 1 + pwrite $end
+$var reg 1 ) req $end
+$var reg 2 i state [1:0] $end
+$var reg 1 j trans_valid $end
+$var reg 32 k wdata_reg [31:0] $end
+$var reg 1 l write_reg $end
+$scope task read_trans $end
+$var reg 32 m addr [31:0] $end
+$var reg 32 n data [31:0] $end
+$upscope $end
+$scope task write_trans $end
+$var reg 32 o addr [31:0] $end
+$var reg 32 p data [31:0] $end
+$upscope $end
+$upscope $end
+$scope module slave0 $end
+$var wire 32 q base_addr [31:0] $end
+$var wire 32 r paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 M psel $end
+$var wire 32 s pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 t size [31:0] $end
+$var reg 32 u prdata [31:0] $end
+$var reg 1 8 pready $end
+$upscope $end
+$scope module slave1 $end
+$var wire 32 v base_addr [31:0] $end
+$var wire 32 w paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 N psel $end
+$var wire 32 x pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 y size [31:0] $end
+$var reg 32 z prdata [31:0] $end
+$var reg 1 7 pready $end
+$upscope $end
+$scope module slave2 $end
+$var wire 32 { base_addr [31:0] $end
+$var wire 32 | paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 O psel $end
+$var wire 32 } pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 ~ size [31:0] $end
+$var reg 32 !" prdata [31:0] $end
+$var reg 1 6 pready $end
+$upscope $end
+$scope module slave3 $end
+$var wire 32 "" base_addr [31:0] $end
+$var wire 32 #" paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 P psel $end
+$var wire 32 $" pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 %" size [31:0] $end
+$var reg 32 &" prdata [31:0] $end
+$var reg 1 5 pready $end
+$upscope $end
+$scope module slave4 $end
+$var wire 32 '" base_addr [31:0] $end
+$var wire 32 (" paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 Q psel $end
+$var wire 32 )" pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 *" size [31:0] $end
+$var reg 32 +" prdata [31:0] $end
+$var reg 1 4 pready $end
+$upscope $end
+$scope module slave5 $end
+$var wire 32 ," base_addr [31:0] $end
+$var wire 32 -" paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 R psel $end
+$var wire 32 ." pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 /" size [31:0] $end
+$var reg 32 0" prdata [31:0] $end
+$var reg 1 3 pready $end
+$upscope $end
+$scope module slave6 $end
+$var wire 32 1" base_addr [31:0] $end
+$var wire 32 2" paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 S psel $end
+$var wire 32 3" pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 4" size [31:0] $end
+$var reg 32 5" prdata [31:0] $end
+$var reg 1 2 pready $end
+$upscope $end
+$scope module slave7 $end
+$var wire 32 6" base_addr [31:0] $end
+$var wire 32 7" paddr [31:0] $end
+$var wire 1 ! pclk $end
+$var wire 1 G penable $end
+$var wire 1 " prstn $end
+$var wire 1 T psel $end
+$var wire 32 8" pwdata [31:0] $end
+$var wire 1 V pwrite $end
+$var wire 32 9" size [31:0] $end
+$var reg 32 :" prdata [31:0] $end
+$var reg 1 1 pready $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx :"
+b10000000000000000000000 9"
+b0 8"
+b0 7"
+b1110000000000000000000000 6"
+bx 5"
+b10000000000000000000000 4"
+b0 3"
+b0 2"
+b1100000000000000000000000 1"
+bx 0"
+b10000000000000000000000 /"
+b0 ."
+b0 -"
+b1010000000000000000000000 ,"
+bx +"
+b10000000000000000000000 *"
+b0 )"
+b0 ("
+b1000000000000000000000000 '"
+bx &"
+b10000000000000000000000 %"
+b0 $"
+b0 #"
+b110000000000000000000000 ""
+bx !"
+b10000000000000000000000 ~
+b0 }
+b0 |
+b100000000000000000000000 {
+bx z
+b10000000000000000000000 y
+b0 x
+b0 w
+b10000000000000000000000 v
+bx u
+b10000000000000000000000 t
+b0 s
+b0 r
+b0 q
+bx p
+bx o
+bx n
+bx m
+xl
+bx k
+xj
+b0 i
+b0 h
+b0 g
+b0 f
+bx e
+b0 d
+bx c
+bx b
+bx a
+bx `
+x_
+bx ^
+x]
+b0 \
+b0 [
+b0 Z
+b0 Y
+bx X
+b0 W
+0V
+b0 U
+0T
+0S
+0R
+0Q
+0P
+0O
+0N
+0M
+0L
+0K
+0J
+b0 I
+b0 H
+0G
+b0 F
+0E
+b0 D
+b0 C
+0B
+0A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+bx 9
+08
+07
+06
+05
+04
+03
+02
+01
+00
+0/
+b0 .
+b0 -
+0,
+0+
+0*
+0)
+z(
+bz '
+0&
+0%
+bx $
+bx #
+0"
+0!
+$end
+#5
+1!
+#10
+0!
+#15
+1!
+1"
+#20
+0!
+#25
+1%
+1*
+1_
+b11011110101011011011111011101111 ^
+b100 X
+1!
+b11011110101011011011111011101111 c
+b100 b
+#30
+0!
+#35
+1,
+b1 Y
+1]
+1!
+#40
+0!
+#45
+b10 Y
+b11011110101011011011111011101111 .
+b11011110101011011011111011101111 [
+b100 D
+b100 Z
+10
+1V
+b1 \
+1!
+#50
+0!
+#55
+1B
+1M
+b10 \
+1L
+b11011110101011011011111011101111 U
+b11011110101011011011111011101111 s
+b11011110101011011011111011101111 x
+b11011110101011011011111011101111 }
+b11011110101011011011111011101111 $"
+b11011110101011011011111011101111 )"
+b11011110101011011011111011101111 ."
+b11011110101011011011111011101111 3"
+b11011110101011011011111011101111 8"
+b100 F
+b100 r
+b100 w
+b100 |
+b100 #"
+b100 ("
+b100 -"
+b100 2"
+b100 7"
+1!
+#60
+0!
+#65
+bx I
+bx d
+bx H
+bx W
+1G
+1!
+#70
+0!
+#75
+1!
+#80
+0!
+#85
+1!
+#90
+0!
+#95
+0]
+1!
+#100
+0!
+#105
+0,
+0_
+1!
+b100 `
+#110
+0!
+#115
+b11011110101011011011111011101111 I
+b11011110101011011011111011101111 d
+b11011110101011011011111011101111 H
+b11011110101011011011111011101111 W
+1J
+b11011110101011011011111011101111 @
+b11011110101011011011111011101111 u
+18
+0V
+1]
+1!
+#120
+0!
+#125
+0J
+0%
+0*
+b1 Y
+0B
+1!
+#130
+0!
+#135
+08
+b0 I
+b0 d
+b0 H
+b0 W
+0M
+b1 \
+0G
+0L
+b0 U
+b0 s
+b0 x
+b0 }
+b0 $"
+b0 )"
+b0 ."
+b0 3"
+b0 8"
+b0 F
+b0 r
+b0 w
+b0 |
+b0 #"
+b0 ("
+b0 -"
+b0 2"
+b0 7"
+b10 Y
+0B
+1!
+#140
+0!
+#145
+1B
+b10 \
+b10 Y
+b0 #
+0]
+b0 a
+1!
+#150
+0!
+#155
+1l
+b11001010111111101111000000001101 k
+b1110000000000000000001000 e
+1!
+b11001010111111101111000000001101 p
+b1110000000000000000001000 o
+#160
+0!
+#165
+1)
+1j
+1!
+#170
+0!
+#175
+1&
+1E
+1!
+#180
+0!
+#185
+1+
+b1 f
+1!
+#190
+0!
+#195
+b10 f
+b11001010111111101111000000001101 -
+b11001010111111101111000000001101 h
+b1110000000000000000001000 C
+b1110000000000000000001000 g
+1/
+b1 i
+1V
+1!
+#200
+0!
+#205
+1A
+1T
+1L
+b11001010111111101111000000001101 U
+b11001010111111101111000000001101 s
+b11001010111111101111000000001101 x
+b11001010111111101111000000001101 }
+b11001010111111101111000000001101 $"
+b11001010111111101111000000001101 )"
+b11001010111111101111000000001101 ."
+b11001010111111101111000000001101 3"
+b11001010111111101111000000001101 8"
+b1110000000000000000001000 F
+b1110000000000000000001000 r
+b1110000000000000000001000 w
+b1110000000000000000001000 |
+b1110000000000000000001000 #"
+b1110000000000000000001000 ("
+b1110000000000000000001000 -"
+b1110000000000000000001000 2"
+b1110000000000000000001000 7"
+b10 i
+1!
+#210
+0!
+#215
+bx I
+bx d
+bx H
+bx W
+1G
+1!
+#220
+0!
+#225
+0j
+1!
+#230
+0!
+#235
+1!
+#240
+0!
+#245
+1]
+1!
+#250
+0!
+#255
+1!
+#260
+0!
+#265
+1!
+#270
+0!
+#275
+bx #
+0]
+bx a
+1!
+#280
+0!
+#285
+0+
+0l
+1!
+b1110000000000000000001000 m
+#290
+0!
+#295
+b11001010111111101111000000001101 I
+b11001010111111101111000000001101 d
+b11001010111111101111000000001101 H
+b11001010111111101111000000001101 W
+1K
+b11001010111111101111000000001101 9
+b11001010111111101111000000001101 :"
+11
+0V
+1j
+1!
+#300
+0!
+#305
+0K
+0&
+0)
+b1 f
+0A
+1!
+#310
+0!
+#315
+01
+b0 I
+b0 d
+b0 H
+b0 W
+0T
+b1 i
+0G
+0L
+b0 U
+b0 s
+b0 x
+b0 }
+b0 $"
+b0 )"
+b0 ."
+b0 3"
+b0 8"
+b0 F
+b0 r
+b0 w
+b0 |
+b0 #"
+b0 ("
+b0 -"
+b0 2"
+b0 7"
+b10 f
+0A
+1!
+#320
+0!
+#325
+1A
+b10 i
+b0 $
+0j
+b0 n
+1!
+#330
+0!
+#335
+1_
+b10010001101000101011001111000 ^
+b10000000000000000000000 X
+1!
+b10010001101000101011001111000 c
+b10000000000000000000000 b
+#340
+0!
+#345
+1]
+1!
+#350
+0!
+#355
+1!
+#360
+0!
+#365
+1!
+#370
+0!
+#375
+1!
+#380
+0!
+#385
+1!
+#390
+0!
+#395
+1!
+#400
+0!
+#405
+0]
+1!
+#410
+0!
+#415
+b10000000000000000000000 e
+1!
+b10000000000000000000000 m
+#420
+0!
+#425
+1j
+1!
+#430
+0!
+#435
+1!
+#440
+0!
+#445
+1!
+#450
+0!
+#455
+0j
+1!
+#460
+0!
+#465
+1!
+#470
+0!
+#475
+1!
+#480
+0!
+#485
+1!
+#490
+0!
+#495
+1!
+#500
+0!
+#505
+1!
+#510
+0!
+#515
+1!
+#520
+0!
+#525
+1!
+#530
+0!
+#535
+1!
+#540
+0!
+#545
+1!
+#550
+0!
+#555
+1!
